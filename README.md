@@ -1,6 +1,6 @@
 # ulta-themes
 
-Courtroom themes for ULTA AO.
+Courtroom themes designed for ULTA AO.
 
 | Theme | Window |
 | --- | --- |
@@ -11,6 +11,6 @@ Courtroom themes for ULTA AO.
 
 ## Install
 
-Copy the theme folders you want into the `themes` folder of your `base`, then pick one in Options. The themes already come with the ULTA AO download.
+Copy the theme folders you want into the `themes` folder of your `base`, then pick one in the Settings menu. The themes already come with the ULTA AO download.
 
 Some sounds used by the themes (testimony, cross examination, verdicts) are bundled with the client, so a theme used on its own may play without them.
