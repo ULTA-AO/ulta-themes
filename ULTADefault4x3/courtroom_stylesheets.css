@@ -10,6 +10,7 @@ QAbstractItemView {
   selection-background-color: #e0b441; selection-color: #1b1405;
 }
 QListView, QListWidget, QTreeView {
+  show-decoration-selected: 0;
   color: #e4e6eb; background-color: #171a21;
   selection-background-color: #e0b441; selection-color: #1b1405;
 }
