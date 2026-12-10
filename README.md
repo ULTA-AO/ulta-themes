@@ -12,7 +12,7 @@ Courtroom themes designed for ULTA AO.
 
 ## Install
 
-Copy the theme folders you want into the `themes` folder of your `base`, then pick one in the Settings menu. All but the 1440p themes already come with the ULTA AO download.
+Copy the theme folders you want into the `themes` folder of your `base`, then pick one in the Settings menu. They all come with the ULTA AO download.
 
 The 1440p themes need the UI scale in Settings at 100%. These themes need ULTA AO 1.1.2 or newer.
 
